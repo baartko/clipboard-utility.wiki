@@ -16,7 +16,7 @@ copy('test', ({ type, value }) => {
 })
 ```
 
-## 1.0.1
+## 1.0.2
 
 ```
 const copy = require('clipboard-utility')
