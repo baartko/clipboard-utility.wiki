@@ -31,3 +31,25 @@ copy('test', ({ type, value }) => {
   }
 })
 ```
+
+## 1.0.3
+
+
+There are 2 ways to use that.
+
+> Use destructuring to get properties
+
+`const { success, value } = require('clipboard-utility')`
+
+> Use callback to provide an action, after copy process is done
+
+```
+copy('reloadToURL', ({ success, value }) => {
+  if (!success) {
+    // early quit
+  }
+
+  // e.g
+  history.push({ pathname: value })
+})
+```
